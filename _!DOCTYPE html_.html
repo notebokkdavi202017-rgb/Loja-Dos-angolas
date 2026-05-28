@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Angolas - Loja de Informática</title>
+
+    <style>
+        body {
+            background: url("https://pixabay.com/pt/images/search/tecnologia%20fundo/") no-repeat center center fixed;
+            background-size: cover;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: white;
+            backdrop-filter: blur(4px);
+        }
+
+        header {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 20px;
+            text-align: center;
+            font-size: 35px;
+            font-weight: bold;
+        }
+
+        .produtos {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: rgba(0, 0, 0, 0.65);
+            width: 260px;
+            padding: 15px;
+            border-radius: 12px;
+            text-align: center;
+            margin: 20px;
+            transition: transform 0.2s;
+            cursor: pointer;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            background: rgba(0, 0, 0, 0.8);
+        }
+
+        .card img {
+            width: 140px;
+            height: 140px;
+            border-radius: 10px;
+        }
+
+        footer {
+            margin-top: 50px;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 15px;
+            text-align: center;
+            font-size: 18px;
+        }
+    </style>
+
+    <script>
+        function mostrar(desc) {
+            alert(desc);
+        }
+    </script>
+</head>
+
+<body>
+
+<header>🖥️ ANGOLAS – Loja de Informática</header>
+
+<div class="produtos">
+
+    <!-- HEADSET -->
+    <div class="card" onclick="mostrar('Headset Gamer RGB — Confortável, potente e de alta qualidade.')">
+        <img src="https://m.media-amazon.com/images/I/61xgPLZldYL._AC_SL1500_.jpg" alt="Headset Gamer">
+        <h3>Headset Gamer</h3>
+        <p>R$ 149,90</p>
+    </div>
+
+    <!-- TECLADO MECÂNICO -->
+    <div class="card" onclick="mostrar('Teclado Mecânico RGB — Switch Blue, iluminação personalizável.')">
+        <img src="https://images.kabum.com.br/produtos/fotos/472044/teclado-mecanico-gamer-kbm-gaming-tg600-preto-60-e-abnt2-rgb-switch-gateron-blue-kgtg600ptaz_1693404061_gg.jpg" alt="Teclado Mecânico">
+        <h3>Teclado Mecânico</h3>
+        <p>R$ 199,90</p>
+    </div>
+
+    <!-- MOUSE GAMER -->
+    <div class="card" onclick="mostrar('Mouse Gamer Laser X7 — 3200 DPI, 7 botões, RGB.')">
+        <img src="https://cf.shopee.com.br/file/sg-11134201-22110-ec4u45zzy5jv92" alt="Mouse Gamer">
+        <h3>Mouse Gamer</h3>
+        <p>R$ 89,90</p>
+    </div>
+
+    <!-- MONITOR GAMER -->
+    <div class="card" onclick="mostrar('Monitor Gamer — Full HD, ideal para jogos e produtividade.')">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_981637-MLB74250895869_022024-F.webp" alt="Monitor Gamer">
+        <h3>Monitor Gamer</h3>
+        <p>R$ 799,90</p>
+    </div>
+
+    <!-- SSD -->
+    <div class="card" onclick="mostrar('SSD 512GB NVMe — Alta velocidade para seu PC.')">
+        <img src="https://cdn.awsli.com.br/600x450/1794/1794252/produto/2754604202d9c1b1c2.jpg" alt="SSD 512GB">
+        <h3>SSD 512GB NVMe</h3>
+        <p>R$ 159,90</p>
+    </div>
+
+</div>
+
+<footer>
+    📞 Contato: <strong>38 99943-2773</strong> <br>
+    📸 Instagram: <strong>@Davizin_futsal06</strong>
+</footer>
+
+</body>
+</html>
